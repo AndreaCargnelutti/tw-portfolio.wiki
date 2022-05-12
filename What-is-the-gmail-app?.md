@@ -8,6 +8,5 @@ Gmail app allows you to:
 * Receive emails
 
 
-### Example
-![old Gmail webapp](https://upload.wikimedia.org/wikipedia/en/6/67/Gmail_2004.png)
+
 

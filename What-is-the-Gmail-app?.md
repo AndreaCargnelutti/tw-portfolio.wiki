@@ -6,7 +6,3 @@ Gmail app allows you to:
 * Write emails
 * Send emails
 * Receive emails
-
-
-
-

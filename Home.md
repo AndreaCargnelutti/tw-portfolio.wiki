@@ -10,3 +10,5 @@ Welcome to the tw-portfolio wiki!
 1. step element
 1. step element
 1. step element
+
+https://github.com/AndreaCargnelutti/tw-portfolio/blob/main/Pastel%20Abstract%20Business%20Competitor%20Analysis%20Tips%20Infographic.png
